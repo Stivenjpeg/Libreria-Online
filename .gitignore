@@ -1,0 +1,15 @@
+# Archivos de configuración locales
+*.env
+*.ini
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Carpetas de caché
+cache/
+tmp/
+
+# Configuración de XAMPP
+htdocs/xampp/
+htdocs/dashboard/
