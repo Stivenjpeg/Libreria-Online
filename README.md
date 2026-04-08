@@ -73,4 +73,4 @@ Este proyecto tiene como finalidad demostrar la integración de tecnologías web
 ## 🚀 Acceso al sistema
 
 Una vez desplegado, puedes acceder al sistema desde tu navegador mediante el enlace correspondiente:
-[URL: ](libreria-online-sr.page.gd)
+[libreria-online-sr.page.gd](libreria-online-sr.page.gd)
